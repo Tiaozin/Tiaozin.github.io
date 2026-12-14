@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sebastião Marcos (Tiaozin) — Portfólio</title>
+  <meta name="description" content="Portfólio de Sebastião Marcos — Estudante de Sistemas de Informação (IFMG) com foco em Redes, Infraestrutura, Suporte Técnico e Hardware." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="networkCanvas"></canvas>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">&lt;<span>Tiaozin</span> /&gt;</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#topologia">Topologia</a>
+        <a href="#demo">Diagnóstico</a>
+        <a href="#habilidades">Áreas & Stack</a>
+        <a href="#projetos">Ferramentas & Projetos</a>
+        <a href="#extensao">Extensão</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-text">
+        <div class="hero-badges">
+          <span class="badge-top">Sistemas de Informação • IFMG</span>
+          <span class="badge-live" id="ghLiveBadge">
+            <span class="pulse-dot"></span> Sincronizando GitHub...
+          </span>
+        </div>
+        <h1>Olá, eu sou <span>Sebastião Marcos</span></h1>
+        <p class="subtitle">
+          Redes, Infraestrutura, Suporte Técnico e Manutenção de Hardware — usando desenvolvimento e automação como ferramentas para resolver problemas reais.
+        </p>
+        <div class="hero-actions">
+          <a href="#topologia" class="btn btn-primary">Explorar Topologia</a>
+          <a href="#demo" class="btn btn-outline">Diagnóstico Web</a>
+          <a href="https://github.com/Tiaozin" target="_blank" rel="noopener" class="btn btn-outline">GitHub (@Tiaozin)</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <img src="https://github.com/Tiaozin.png" alt="Foto de Sebastião Marcos" />
+      </div>
+    </section>
+
+    <!-- Terminal Interativo -->
+    <section class="container terminal-section">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">tiaozin@ifmg-sje: ~ (Terminal Interativo)</span>
+        </div>
+        <div class="terminal-body" id="terminalOutput">
+          <p class="term-line"><span class="prompt">tiaozin@portfolio:~$</span> neofetch</p>
+          <p class="term-response">
+            <strong>Sebastião Marcos (@Tiaozin)</strong> — Bacharelado em Sistemas de Informação (IFMG • 6º período)<br />
+            <span class="accent">Foco Principal:</span> Redes • Infraestrutura • Suporte Técnico • Diagnóstico de Hardware<br />
+            <span class="accent">Ferramentas:</span> Automação com C# (.NET 8), Python, PHP e Bancos de Dados<br />
+            <span class="accent">Dica:</span> Clique nos comandos abaixo ou digite <code>help</code> e aperte Enter.
+          </p>
+        </div>
+        <div class="terminal-quick-cmds">
+          <button type="button" data-cmd="help">help</button>
+          <button type="button" data-cmd="redes">redes</button>
+          <button type="button" data-cmd="nexora">nexora</button>
+          <button type="button" data-cmd="github">github</button>
+          <button type="button" data-cmd="clear">clear</button>
+        </div>
+        <div class="terminal-input-row">
+          <span class="prompt">tiaozin@portfolio:~$</span>
+          <input type="text" id="terminalInput" placeholder="Digite um comando (ex: help, redes, nexora, github)..." autocomplete="off" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="section container reveal">
+      <h2 class="section-title">Sobre mim</h2>
+      <div class="about-grid">
+        <div class="card spotlight-card">
+          <p>
+            Sou estudante de Bacharelado em <strong>Sistemas de Informação</strong> no <strong>IFMG – Campus São João Evangelista (MG)</strong> e técnico em manutenção e diagnóstico de computadores.
+          </p>
+          <p>
+            Meu foco está em <strong>redes, infraestrutura, suporte e hardware</strong>. Uso programação e bancos de dados como ferramentas práticas para automatizar rotinas, diagnosticar máquinas e organizar atendimentos — como no ecossistema NEXORA.
+          </p>
+        </div>
+        <div class="card spotlight-card">
+          <h3>Foco Atual</h3>
+          <ul class="focus-list">
+            <li>🌐 Foco em <strong>redes, infraestrutura e suporte</strong></li>
+            <li>🖥️ Diagnóstico, otimização e manutenção de hardware</li>
+            <li>🛠️ Ferramentas próprias de automação técnica (<strong>NEXORA</strong>)</li>
+            <li>🎓 6º período de Sistemas de Informação (IFMG)</li>
+            <li>🔧 <code>Se funcionou, não mexe.</code></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topologia de Rede Interativa -->
+    <section id="topologia" class="section container reveal">
+      <div class="section-header">
+        <h2 class="section-title">Topologia & Infraestrutura (Interativa)</h2>
+        <span class="topo-hint">Clique nos nós abaixo para inspecionar</span>
+      </div>
+
+      <div class="topology-wrapper">
+        <div class="topology-diagram">
+          <svg class="topo-lines" viewBox="0 0 800 220" preserveAspectRatio="none">
+            <!-- Gateway -> Switch -->
+            <line x1="130" y1="110" x2="340" y2="110" class="link-line" />
+            <circle r="4" class="packet">
+              <animateMotion dur="2.2s" repeatCount="indefinite" path="M130,110 L340,110" />
+            </circle>
+
+            <!-- Switch -> Estações -->
+            <line x1="340" y1="110" x2="640" y2="50" class="link-line" />
+            <circle r="4" class="packet">
+              <animateMotion dur="2.6s" repeatCount="indefinite" path="M340,110 L640,50" />
+            </circle>
+
+            <!-- Switch -> Servidores -->
+            <line x1="340" y1="110" x2="640" y2="170" class="link-line" />
+            <circle r="4" class="packet">
+              <animateMotion dur="2.8s" repeatCount="indefinite" path="M340,110 L640,170" />
+            </circle>
+          </svg>
+
+          <button type="button" class="topo-node active" style="left: 8%; top: 38%;" data-node="gateway">
+            <span class="node-icon">🌐</span>
+            <strong>Gateway / Roteador</strong>
+            <small>192.168.1.1</small>
+          </button>
+
+          <button type="button" class="topo-node" style="left: 36%; top: 38%;" data-node="switch">
+            <span class="node-icon">🔀</span>
+            <strong>Switch / LAN</strong>
+            <small>Camada 2 & 3</small>
+          </button>
+
+          <button type="button" class="topo-node" style="left: 68%; top: 10%;" data-node="estacoes">
+            <span class="node-icon">🖥️</span>
+            <strong>Estações & Bancada</strong>
+            <small>Windows / LTSC</small>
+          </button>
+
+          <button type="button" class="topo-node" style="left: 68%; top: 64%;" data-node="servidores">
+            <span class="node-icon">🗄️</span>
+            <strong>Serviços & Dados</strong>
+            <small>Web / SQL</small>
+          </button>
+        </div>
+
+        <div class="card topo-details" id="topoDetails">
+          <div class="topo-details-header">
+            <span class="badge-top" id="topoTag">Camada de Borda & Conectividade</span>
+            <h3 id="topoTitle">🌐 Gateway, Roteamento & Conectividade</h3>
+          </div>
+          <p id="topoDesc">
+            Configuração e diagnóstico de roteadores, endereçamento IPv4, DHCP, DNS, NAT, testes de latência/perda de pacotes e resolução de gargalos de rede local e internet.
+          </p>
+          <div class="tags" id="topoTags">
+            <span>TCP/IP</span>
+            <span>DHCP & DNS</span>
+            <span>Roteamento</span>
+            <span>Diagnóstico de Rede</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Interativa estilo NEXORA -->
+    <section id="demo" class="section container reveal">
+      <div class="section-header">
+        <h2 class="section-title">Mini Diagnóstico ao Vivo (Inspirado no NEXORA)</h2>
+        <button id="runDiagBtn" class="btn btn-primary">Rodar Leitura do Sistema</button>
+      </div>
+      <div class="diag-grid" id="diagGrid">
+        <div class="diag-item">
+          <span class="diag-label">Sistema / Plataforma</span>
+          <strong class="diag-value" id="diagOS">Aguardando leitura...</strong>
+        </div>
+        <div class="diag-item">
+          <span class="diag-label">Threads Lógicas (CPU)</span>
+          <strong class="diag-value" id="diagCPU">—</strong>
+        </div>
+        <div class="diag-item">
+          <span class="diag-label">Resolução & Tela</span>
+          <strong class="diag-value" id="diagScreen">—</strong>
+        </div>
+        <div class="diag-item">
+          <span class="diag-label">Conexão / Latência Web</span>
+          <strong class="diag-value" id="diagNet">—</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades & Áreas -->
+    <section id="habilidades" class="section container reveal">
+      <h2 class="section-title">Áreas de Atuação & Tecnologias</h2>
+      <div class="skills-grid">
+        <div class="card spotlight-card">
+          <h3>Redes & Infraestrutura</h3>
+          <div class="tags">
+            <span>Redes de Computadores</span>
+            <span>Infraestrutura de TI</span>
+            <span>Diagnóstico de Hardware</span>
+            <span>Manutenção & Formatação</span>
+            <span>Windows / LTSC</span>
+            <span>Suporte Técnico</span>
+          </div>
+        </div>
+        <div class="card spotlight-card">
+          <h3>Bancos de Dados & Ferramentas</h3>
+          <div class="tags">
+            <span>MySQL</span>
+            <span>PostgreSQL</span>
+            <span>SQLite</span>
+            <span>Firebase</span>
+            <span>Git & GitHub</span>
+            <span>VS Code</span>
+          </div>
+        </div>
+        <div class="card spotlight-card">
+          <h3>Linguagens (Automação & Sistemas)</h3>
+          <div class="tags">
+            <span>C# (.NET 8 / WPF)</span>
+            <span>Python</span>
+            <span>PHP</span>
+            <span>JavaScript</span>
+            <span>C / C++</span>
+            <span>Java</span>
+            <span>HTML5 & CSS3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section container reveal">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Ferramentas & Projetos Desenvolvidos</h2>
+          <p class="gh-meta" id="ghRepoSummary">Carregando status em tempo real do GitHub (@Tiaozin)...</p>
+        </div>
+        <div class="filter-group" id="filterGroup">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="desktop">Suporte & Desktop</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="pesquisa">Pesquisa & IA</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- 1. NEXORA PC Tools -->
+        <article class="project-card spotlight-card" data-category="desktop" data-repo="NEXORA-PC-Tools">
+          <div class="project-thumb">
+            <img
+              src="https://raw.githubusercontent.com/Tiaozin/NEXORA-PC-Tools/main/Assets/preview.png"
+              alt="Preview do NEXORA PC Tools"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="thumb-fallback" style="display: none;">NEXORA PC Tools</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3>NEXORA PC Tools</h3>
+              <span class="repo-updated" data-repo-date></span>
+            </div>
+            <p>
+              Utilitário criado para agilizar bancada e manutenção no Windows: diagnóstico de hardware, limpeza de sistema, planos de energia e instalação em lote via WinGet.
+            </p>
+            <div class="tags">
+              <span>C#</span>
+              <span>.NET 8</span>
+              <span>WPF</span>
+              <span>WinGet</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Tiaozin/NEXORA-PC-Tools" target="_blank" rel="noopener">Código-fonte</a>
+              <a href="https://github.com/Tiaozin/NEXORA-PC-Tools/releases" target="_blank" rel="noopener">Releases (v3.0)</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. NEXORA OS -->
+        <article class="project-card spotlight-card" data-category="web" data-repo="NEXORA-OS">
+          <div class="project-thumb">
+            <div class="thumb-fallback">NEXORA OS</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3>NEXORA OS</h3>
+              <span class="repo-updated" data-repo-date></span>
+            </div>
+            <p>
+              Sistema web de gerenciamento de Ordens de Serviço (OS) para assistência técnica de computadores, com autenticação Google via Firebase e persistência em PHP + SQLite.
+            </p>
+            <div class="tags">
+              <span>PHP</span>
+              <span>SQLite</span>
+              <span>Firebase Auth</span>
+              <span>HTML / CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Tiaozin/NEXORA-OS" target="_blank" rel="noopener">Código-fonte</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Alocação de Horários IFMG -->
+        <article class="project-card spotlight-card" data-category="pesquisa" data-repo="alocacao-horarios-ifmg">
+          <div class="project-thumb">
+            <div class="thumb-fallback">Alocação de Horários • SBPO</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3>Alocação de Horários — IFMG</h3>
+              <span class="repo-updated" data-repo-date></span>
+            </div>
+            <p>
+              Otimização da grade horária do curso de Sistemas de Informação do IFMG-SJE utilizando meta-heurística GRASP e Programação Linear Inteira (HiGHS). Código do artigo SBPO 2026.
+            </p>
+            <div class="tags">
+              <span>Python</span>
+              <span>GRASP</span>
+              <span>Programação Linear</span>
+              <span>HiGHS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Tiaozin/alocacao-horarios-ifmg" target="_blank" rel="noopener">Código-fonte</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Gerenciamento Escolar -->
+        <article class="project-card spotlight-card" data-category="desktop" data-repo="GerenciamentoEscolar">
+          <div class="project-thumb">
+            <div class="thumb-fallback">Gerenciamento Escolar</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3>Gerenciamento Escolar</h3>
+              <span class="repo-updated" data-repo-date></span>
+            </div>
+            <p>
+              Sistema desktop desenvolvido em C# WinForms integrado a banco de dados MySQL para controle e gestão acadêmica.
+            </p>
+            <div class="tags">
+              <span>C#</span>
+              <span>WinForms</span>
+              <span>MySQL</span>
+              <span>POO</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Tiaozin/GerenciamentoEscolar" target="_blank" rel="noopener">Código-fonte</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Chat IA Groq -->
+        <article class="project-card spotlight-card" data-category="pesquisa" data-repo="Chat_IA-DW1">
+          <div class="project-thumb">
+            <div class="thumb-fallback">Chat IA • Groq API</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3>Chat IA (Groq API)</h3>
+              <span class="repo-updated" data-repo-date></span>
+            </div>
+            <p>
+              Interface web responsiva de conversação com inteligência artificial integrada à API do Groq para respostas em tempo real.
+            </p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Groq API</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Tiaozin/Chat_IA-DW1" target="_blank" rel="noopener">Código-fonte</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Extensão & Atuação -->
+    <section id="extensao" class="section container reveal">
+      <h2 class="section-title">Extensão & Comunidade</h2>
+      <div class="ext-grid">
+        <div class="card spotlight-card">
+          <h3>🧒 Informática Básica e Jogos Didáticos</h3>
+          <p>
+            Ação de extensão do IFMG-SJE na <strong>Escola Municipal José Guimarães</strong> com jogos didáticos, demonstração de componentes de hardware e segurança digital para alunos.
+          </p>
+          <a href="https://github.com/Tiaozin/Extensao-Informatica-Alunos-Jose-Guimaraes" target="_blank" rel="noopener" class="text-link">Ver repositório →</a>
+        </div>
+        <div class="card spotlight-card">
+          <h3>👩‍🏫 Capacitação Digital para Professoras</h3>
+          <p>
+            Curso de informática básica do IFMG-SJE para professoras da Escola Municipal José Guimarães, focado em produtividade com atalhos do Windows e Google Drive.
+          </p>
+          <a href="https://github.com/Tiaozin/Extensao-Curso-Professoras-Jose-Guimaraes" target="_blank" rel="noopener" class="text-link">Ver repositório →</a>
+        </div>
+        <div class="card spotlight-card">
+          <h3>🤖 Robótica & Empresa Júnior</h3>
+          <p>
+            Participação em projetos com <strong>LEGO Mindstorms EV3</strong>, ensino de lógica de programação e vivência prática em projetos da Empresa Júnior de Sistemas de Informação.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section container reveal">
+      <div class="contact-box">
+        <h2>Vamos conversar?</h2>
+        <p>Aberto a oportunidades de estágio na área de redes, infraestrutura, suporte técnico ou operações de TI.</p>
+        <div class="contact-links">
+          <a href="https://github.com/Tiaozin" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+          <a href="https://www.linkedin.com/in/sebasti%C3%A3o-marcos-9b2624300/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+          <a href="https://www.instagram.com/tiaoz1n" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido por <strong>Sebastião Marcos</strong> (@Tiaozin) • IFMG Campus São João Evangelista</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
